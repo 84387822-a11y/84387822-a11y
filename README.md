@@ -5,9 +5,7 @@
   详细步骤见同目录《使用说明.md》
 -->
 
-<div align="center">
 
-<img src="https://github.com/84387822-a11y.png" width="112" alt="统帅帅" />
 
 <h1>统帅帅</h1>
 
