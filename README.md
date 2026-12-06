@@ -35,13 +35,6 @@
 - 🐧 **按 fnOS 的习惯来**：贴合飞牛的目录结构、服务管理与窗口内嵌方式
 - 📜 **MIT + 零第三方依赖**：后端只用 Node 内置模块，前端原生 ESM、无框架无构建
 
-## 📊 一点数据
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=84387822-a11y&show_icons=true&theme=tokyonight&hide_border=true&locale=cn&include_all_commits=true" alt="GitHub 统计" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=84387822-a11y&layout=compact&theme=tokyonight&hide_border=true&locale=cn&langs_count=6" alt="常用语言" />
-</p>
-
 ## 🧰 顺手用的东西
 
 <p align="center">
