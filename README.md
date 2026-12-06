@@ -25,7 +25,7 @@
 > 一键体检、系统清理、网络诊断与测速、安全防护、Docker 治理、硬盘存储、文件管理、应用中心。
 > 打包成 `.fpk` 一键装进应用中心，也能 Docker 跑。**全部在你自己的 NAS 内运行，不上传任何数据。**
 
-<a href="https://github.com/84387822-a11y/shuaishuai">
+-📕<a href="https://github.com/84387822-a11y/shuaishuai">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=84387822-a11y&repo=shuaishuai&theme=tokyonight&hide_border=true&locale=cn" alt="shuaishuai" />
 
 - 🧩 **装完就能点**：不写配置文件，不做初始化向导，进页面就是全部功能
