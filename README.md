@@ -24,6 +24,9 @@
 > **NAS助手** · 面向飞牛 fnOS 的一体化本地 Web 工具箱
 > 一键体检、系统清理、网络诊断与测速、安全防护、Docker 治理、硬盘存储、文件管理、应用中心。
 > 打包成 `.fpk` 一键装进应用中心，也能 Docker 跑。**全部在你自己的 NAS 内运行，不上传任何数据。**
+<p align="center">
+  <img width="100%" alt="NAS助手" src="./banner.png">
+</p>
 
 <a href="https://github.com/84387822-a11y/shuaishuai">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=84387822-a11y&repo=shuaishuai&theme=tokyonight&hide_border=true&locale=cn" alt="shuaishuai" />
