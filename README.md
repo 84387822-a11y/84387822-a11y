@@ -27,20 +27,7 @@
 
 <a href="https://github.com/84387822-a11y/shuaishuai">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=84387822-a11y&repo=shuaishuai&theme=tokyonight&hide_border=true&locale=cn" alt="shuaishuai" />
-</a>
-● ● ●   shuaishuai@fnos  —  bash — 80×24
-────────────────────────────────────────────
-shuaishuai@fnos:~$ whoami
-  统帅帅 · 给 NAS 做点好用的小工具
 
-┌────────── ⬇ 下载安装 ─────────────────────┐
-│ fnOS 社区版    .fpk · x86 / arm    [下载.fpk] │
-│ Docker         $ docker compose up -d      │
-│ 社区版 Releases: github.com/.../shuaishuai/releases │
-└────────────────────────────────────────────┘
-
-shuaishuai@fnos:~$ ./toolkit --info
-...
 - 🧩 **装完就能点**：不写配置文件，不做初始化向导，进页面就是全部功能
 - 🐧 **按 fnOS 的习惯来**：贴合飞牛的目录结构、服务管理与窗口内嵌方式
 - 📜 **MIT + 零第三方依赖**：后端只用 Node 内置模块，前端原生 ESM、无框架无构建
