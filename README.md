@@ -33,8 +33,6 @@
 - 🐧 **按 fnOS 的习惯来**：贴合飞牛的目录结构、服务管理与窗口内嵌方式
 - 📜 **MIT + 零第三方依赖**：后端只用 Node 内置模块，前端原生 ESM、无框架无构建
 
-## 🧰 顺手用的东西
-
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
